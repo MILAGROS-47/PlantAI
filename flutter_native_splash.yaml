@@ -1,0 +1,13 @@
+# Pantalla nativa (antes de que cargue Flutter): solo fondo blanco, sin logo,
+# para que la primera aparición del logo sea la animación de intro_screen.dart.
+# Después de cambiar este archivo ejecuta:  dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#FFFFFF"
+  color_dark: "#FFFFFF"
+  android_12:
+    color: "#FFFFFF"
+    color_dark: "#FFFFFF"
+  android: true
+  ios: true
+  web: false
+  fullscreen: true
